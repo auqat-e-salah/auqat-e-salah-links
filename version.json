@@ -1,8 +1,8 @@
 {
-  "versionCode": 101,
+  "versionCode": 104,
   "versionName": "1.0",
   "apkUrl": "https://auqat-e-salah.github.io/auqat-e-salah-links/Auqat-e-Salah-Android.apk",
   "apkSize": 5466002,
-  "notesUr": "میری مسجد کے نمبر، محفوظ مساجد کی خاموشی ترتیب، اوقات بورڈ پر عارضی لگائیں کی وضاحت اور گیزر سہولت۔",
-  "notesEn": "My Mosque numbering, saved-mosque silence settings, temporary times-board explanation and geyser facility."
+  "notesUr": "مسجد کا صفحہ مختصر اور صاف؛ خاموشی کی ترتیب الگ ونڈو میں صرف محفوظ مساجد کے لیے۔ شیئر کریں کا لفظ ہر جگہ۔",
+  "notesEn": "Mosque page short and clean; silence settings in a separate window for saved mosques only. Share wording updated."
 }
