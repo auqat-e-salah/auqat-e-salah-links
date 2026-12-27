@@ -1,8 +1,8 @@
 {
-  "versionCode": 113,
+  "versionCode": 114,
   "versionName": "1.0",
   "apkUrl": "https://auqat-e-salah.github.io/auqat-e-salah-links/Auqat-e-Salah-Android.apk",
   "apkSize": 5531722,
-  "notesUr": "قریبی مساجد صاف ہو گئی: نیچے قریب ترین، فلٹر اور نقشہ کی تیرتی پٹی؛ فلٹر شیٹ میں ہر قسم کا ایک بٹن۔ عام نمازی کے لیے اکاؤنٹ اختیاری ہے۔",
-  "notesEn": "Nearby Mosques cleaned: floating Nearest, Filter and Map pill; one button per filter kind. Account is optional for ordinary worshippers."
+  "notesUr": "مزید سے مسجد QR کا الگ بٹن ہٹا دیا گیا ہے؛ QR صرف نیچے درمیان والے نشان سے کھلے گا۔",
+  "notesEn": "Removed the separate Mosque QR button from More; QR opens only from the bottom-centre icon."
 }
