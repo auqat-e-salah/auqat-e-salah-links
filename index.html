@@ -1,105 +1,111 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ur" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>اوقاتِ صلاۃ — ایپ میں کھولیں</title>
-  <meta name="description" content="Auqat-e-Salah app link">
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Nastaliq Urdu", Arial, sans-serif;
-      background: #f4f7f5;
-      color: #17352a;
-      text-align: center;
-      line-height: 1.9;
-    }
-    main {
-      width: 100%;
-      max-width: 460px;
-      background: #ffffff;
-      border: 1px solid #dce7e1;
-      border-radius: 20px;
-      padding: 32px 24px;
-      box-shadow: 0 12px 36px rgba(23, 53, 42, 0.10);
-    }
-    h1 { margin: 0 0 12px; font-size: 1.7rem; line-height: 1.6; }
-    p { margin: 0 0 14px; font-size: 1.05rem; }
-    .code {
-      direction: ltr;
-      unicode-bidi: embed;
-      display: inline-block;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      background: #eef5f1;
-      border-radius: 8px;
-      padding: 2px 10px;
-      word-break: break-all;
-    }
-    .button {
-      display: inline-block;
-      margin-top: 10px;
-      padding: 14px 28px;
-      border-radius: 999px;
-      background: #137a4a;
-      color: #ffffff;
-      font-size: 1.15rem;
-      font-weight: 700;
-      text-decoration: none;
-    }
-    .button:active { background: #0e5f39; }
-    .note { color: #52665d; font-size: 0.95rem; margin-top: 18px; }
-    [hidden] { display: none !important; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اوقاتِ صلاۃ — ایپ ڈاؤن لوڈ کریں</title>
+<meta name="description" content="اوقاتِ صلاۃ ایپ ڈاؤن لوڈ کریں — نماز کے اوقات، جماعت کا وقت اور خودکار خاموشی۔">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;
+    background:linear-gradient(160deg,#06231a 0%,#0b3d2c 55%,#0e5138 100%);
+    min-height:100vh;display:flex;align-items:center;justify-content:center;
+    padding:20px;color:#12352a;line-height:2.1;
+  }
+  .card{
+    background:#fffdf6;border:2px solid #c9a44a;border-radius:28px;
+    max-width:520px;width:100%;padding:38px 30px 32px;text-align:center;
+    box-shadow:0 24px 60px rgba(0,0,0,.45);
+  }
+  .arch{
+    width:92px;height:92px;margin:0 auto 8px;border:3px solid #c9a44a;
+    border-radius:46px 46px 14px 14px;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(180deg,#0e5138,#06231a);color:#f3d98b;font-size:44px;line-height:1;
+  }
+  h1{font-size:34px;color:#0b3d2c;line-height:1.9}
+  .sub{color:#5a6b62;font-size:17px;margin-bottom:14px}
+  .features{text-align:right;margin:14px auto 20px;max-width:380px;font-size:17px}
+  .features li{list-style:none;padding:3px 0}
+  .features li::before{content:"✓ ";color:#0e7a4f;font-weight:bold}
+  .btn{
+    display:block;width:100%;padding:14px 18px;margin:10px 0;border-radius:16px;
+    font-family:inherit;font-size:20px;font-weight:bold;text-decoration:none;cursor:pointer;border:none;
+  }
+  .btn-main{background:linear-gradient(180deg,#0e7a4f,#0b5c3c);color:#fff;box-shadow:0 8px 20px rgba(11,92,60,.35)}
+  .btn-gold{background:linear-gradient(180deg,#e3c26a,#c9a44a);color:#2c2103}
+  .btn-ghost{background:transparent;color:#0b5c3c;border:2px solid #0b5c3c}
+  .note{color:#5a6b62;font-size:15px;margin-top:14px;line-height:2}
+  .hidden{display:none}
+  .spin{
+    width:46px;height:46px;margin:16px auto;border-radius:50%;
+    border:5px solid #e7dfc8;border-top-color:#0b5c3c;animation:sp 1s linear infinite;
+  }
+  @keyframes sp{to{transform:rotate(360deg)}}
+</style>
 </head>
 <body>
-  <main>
-    <h1>اوقاتِ صلاۃ</h1>
-    <p id="message">ایپ کھولی جا رہی ہے…</p>
-    <p id="code-wrap" hidden>کوڈ: <span class="code" id="code"></span></p>
-    <a class="button" id="open-app" href="#" hidden>ایپ میں کھولیں</a>
-    <p class="note" id="note">اگر ایپ خود نہ کھلے تو اوپر والا بٹن دبائیں۔ یقینی بنائیں کہ آپ کے فون میں اوقاتِ صلاۃ ایپ انسٹال ہے۔</p>
-  </main>
-  <script>
-    (function () {
-      var params = new URLSearchParams(window.location.search);
-      var helperCode = (params.get("h") || "").trim();
-      var masjidCode = (params.get("m") || "").trim();
-      var code = helperCode || masjidCode;
-      var isHelper = Boolean(helperCode);
+<main class="card">
+  <div class="arch" aria-hidden="true">☪</div>
+  <h1>اوقاتِ صلاۃ</h1>
 
-      var message = document.getElementById("message");
-      var codeWrap = document.getElementById("code-wrap");
-      var codeElement = document.getElementById("code");
-      var button = document.getElementById("open-app");
-      var note = document.getElementById("note");
+  <!-- No code: download page -->
+  <section id="download">
+    <p class="sub">نماز کے اوقات اور جماعت کا وقت، آپ کے موبائل میں</p>
+    <ul class="features">
+      <li>ہر نماز کا وقت اور جماعت کا وقت ایک نظر میں</li>
+      <li>جماعت کے وقت موبائل خود خاموش</li>
+      <li>اپنی مسجد محفوظ کریں، تازہ اوقات خود ملیں</li>
+      <li>نماز کا ریکارڈ، قضا اور الارم</li>
+    </ul>
+    <a class="btn btn-main" href="https://auqat-e-salah.github.io/auqat-e-salah-links/Auqat-e-Salah-Android.apk">ایپ ڈاؤن لوڈ کریں</a>
+    <a class="btn btn-ghost" href="auqat://masjid/">ایپ کھولیں</a>
+    <p class="note">اگر ایپ پہلے سے انسٹال ہے تو «ایپ کھولیں» دبائیں۔<br>ڈاؤن لوڈ کے بعد فائل کھول کر انسٹال کر لیں۔</p>
+  </section>
 
-      if (!code) {
-        message.textContent = "اس لنک میں کوئی کوڈ موجود نہیں ہے۔ براہ کرم مکمل لنک دوبارہ کھولیں۔";
-        note.textContent = "لنک میں ?h=CODE یا ?m=CODE شامل ہونا چاہیے۔";
-        return;
-      }
+  <!-- Valid h/m code: opening app -->
+  <section id="opening" class="hidden">
+    <p class="sub" id="openingText">ایپ کھولی جا رہی ہے…</p>
+    <div class="spin" aria-hidden="true"></div>
+    <a class="btn btn-main" id="openBtn" href="#">ایپ میں کھولیں</a>
+    <a class="btn btn-gold" href="https://auqat-e-salah.github.io/auqat-e-salah-links/Auqat-e-Salah-Android.apk">ایپ ڈاؤن لوڈ کریں</a>
+    <p class="note">اگر ایپ خود نہ کھلے تو اوپر والا بٹن دبائیں۔<br>اگر ایپ انسٹال نہیں تو پہلے ڈاؤن لوڈ کر کے انسٹال کریں، پھر یہی لنک دوبارہ کھولیں۔</p>
+  </section>
 
-      var deepLink = "auqat://" + (isHelper ? "masjid-helper" : "masjid") + "/" + encodeURIComponent(code);
+  <!-- Invalid code -->
+  <section id="invalid" class="hidden">
+    <p class="sub">یہ لنک مکمل نہیں لگ رہا۔ براہِ کرم مکمل لنک دوبارہ کھولیں، یا بھیجنے والے سے نیا لنک منگوا لیں۔</p>
+    <a class="btn btn-main" href="https://auqat-e-salah.github.io/auqat-e-salah-links/Auqat-e-Salah-Android.apk">ایپ ڈاؤن لوڈ کریں</a>
+    <a class="btn btn-ghost" href="auqat://masjid/">ایپ کھولیں</a>
+  </section>
+</main>
 
-      message.textContent = isHelper
-        ? "مسجد معاون (Helper) کوڈ کے لیے ایپ کھولی جا رہی ہے…"
-        : "مسجد کوڈ کے لیے ایپ کھولی جا رہی ہے…";
-      codeElement.textContent = code;
-      codeWrap.hidden = false;
-      button.href = deepLink;
-      button.hidden = false;
+<script>
+(function () {
+  var params = new URLSearchParams(location.search);
+  var h = params.get('h'), m = params.get('m');
+  var raw = h !== null ? h : m;
+  var isHelper = h !== null;
 
-      // Automatically attempt to open the app; the button remains as a fallback.
-      window.setTimeout(function () {
-        window.location.href = deepLink;
-      }, 600);
-    })();
-  </script>
+  function show(id) {
+    ['download', 'opening', 'invalid'].forEach(function (s) {
+      document.getElementById(s).classList.toggle('hidden', s !== id);
+    });
+  }
+
+  if (raw === null) { show('download'); return; }
+
+  var code = String(raw).replace(/-/g, '').trim().toUpperCase();
+  if (!/^[A-Z0-9]{8,32}$/.test(code)) { show('invalid'); return; }
+
+  var deep = 'auqat://' + (isHelper ? 'masjid-helper/' : 'masjid/') + code;
+  document.getElementById('openingText').textContent =
+    isHelper ? 'انتظامیہ میں شامل ہونے کے لیے ایپ کھولی جا رہی ہے…'
+             : 'مسجد کھولنے کے لیے ایپ کھولی جا رہی ہے…';
+  document.getElementById('openBtn').href = deep;
+  show('opening');
+  setTimeout(function () { location.href = deep; }, 600);
+})();
+</script>
 </body>
 </html>
