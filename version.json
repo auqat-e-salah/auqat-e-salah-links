@@ -1,8 +1,8 @@
 {
-  "versionCode": 109,
+  "versionCode": 110,
   "versionName": "1.0",
   "apkUrl": "https://auqat-e-salah.github.io/auqat-e-salah-links/Auqat-e-Salah-Android.apk",
-  "apkSize": 5474194,
-  "notesUr": "QR کھلتے ہی کیمرہ خود کھل جائے گا، کوڈ نیچے شامل کر سکتے ہیں۔ اپڈیٹ ڈاؤن لوڈ رکے تو وہیں سے آگے بڑھے گا۔",
-  "notesEn": "QR opens the camera directly, code box below. Update download resumes where it stopped."
+  "apkSize": 5482386,
+  "notesUr": "موبائل نمبر اور پاس ورڈ سے اکاؤنٹ بنائیں، سارا ڈیٹا خفیہ بیک اپ میں محفوظ رہے گا اور نئے موبائل پر واپس آ جائے گا۔ بحالی کوڈ محفوظ رکھیں۔",
+  "notesEn": "Create an account with mobile number and password; all data stays in an encrypted backup and returns on a new phone. Keep the recovery code safe."
 }
