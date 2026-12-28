@@ -1,8 +1,8 @@
 {
-  "versionCode": 121,
+  "versionCode": 123,
   "versionName": "1.0",
-  "apkSize": 5601524,
+  "apkSize": 5597428,
   "apkUrl": "https://auqat-e-salah.github.io/auqat-e-salah-links/Auqat-e-Salah-Android.apk",
-  "notesUr": "مزید کے اوپر چھوٹا ترتیب بٹن، ٹک والی فہرست سے فہرست، دو نشان یا تین نشان منتخب کریں۔ نیچے کی ترتیب ثابت: اوقات، ریکارڈ، QR، الارم، مزید۔",
-  "notesEn": "Small Layout button at top of More with tick list; bottom order fixed Times, Record, QR, Alarms, More."
+  "notesUr": "لوکیشن اسکرین صاف: نمبر اور دستی خانے ہٹا دیے، صرف GPS اپڈیٹ اور شہر منتخب کرنا ہے۔ یہاں لوکیشن بدلنے سے رجسٹر شدہ مسجد کی لوکیشن نہیں بدلے گی۔ اضافی بٹن اور لمبی تحریریں بھی کم کر دیں، تفصیل مدد میں ہے۔",
+  "notesEn": "Cleaner location screen: coordinates and manual fields removed; only GPS refresh and city choice remain. Changing location here does not change a registered mosque location. Extra buttons and long texts reduced; detail is in Help."
 }
