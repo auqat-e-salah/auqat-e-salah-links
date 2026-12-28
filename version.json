@@ -1,8 +1,8 @@
 {
-  "versionCode": 123,
+  "versionCode": 124,
   "versionName": "1.0",
-  "apkSize": 5597428,
+  "apkSize": 5601524,
   "apkUrl": "https://auqat-e-salah.github.io/auqat-e-salah-links/Auqat-e-Salah-Android.apk",
-  "notesUr": "لوکیشن اسکرین صاف: نمبر اور دستی خانے ہٹا دیے، صرف GPS اپڈیٹ اور شہر منتخب کرنا ہے۔ یہاں لوکیشن بدلنے سے رجسٹر شدہ مسجد کی لوکیشن نہیں بدلے گی۔ اضافی بٹن اور لمبی تحریریں بھی کم کر دیں، تفصیل مدد میں ہے۔",
-  "notesEn": "Cleaner location screen: coordinates and manual fields removed; only GPS refresh and city choice remain. Changing location here does not change a registered mosque location. Extra buttons and long texts reduced; detail is in Help."
+  "notesUr": "رجسٹریشن پر مستقبل کی سہولتوں کا مختصر ذکر شامل ہے۔ مالی تعاون کے مرحلے پر مکمل رہنمائی ملے گی: معاون، نمازیوں کی تصدیق، مسجد کے نام کا اکاؤنٹ اور دو منظوریاں۔",
+  "notesEn": "Registration now briefly mentions future facilities. Full guidance appears at the financial cooperation stage: assistants, worshipper confirmation, mosque-name account and two approvals."
 }
